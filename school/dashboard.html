@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nexus Dashboard Overview">
+    <title>Nexus - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Dashboard View -->
+    <div id="dashboard-view" class="container dashboard-container animate-fade">
+        <div class="dashboard-header">
+            <div>
+                <h1>Dashboard</h1>
+                <p class="subtitle">Overview of your activity and performance.</p>
+            </div>
+            <button class="logout-btn" id="logout-btn">Log Out</button>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-label">Total Revenue</div>
+                <div class="stat-value">$12,450</div>
+                <div class="stat-label">+15% from last month</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Active Users</div>
+                <div class="stat-value">1,284</div>
+                <div class="stat-label">+5% from last week</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">System Health</div>
+                <div class="stat-value">99.9%</div>
+                <div class="stat-label">All services operational</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Pending Tasks</div>
+                <div class="stat-value">7</div>
+                <div class="stat-label">3 high priority</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="util/toast.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+
+</html>
